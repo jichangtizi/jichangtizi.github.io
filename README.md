@@ -1,4 +1,4 @@
-# 机场梯子 - 12月14日20.2M/S|免费Clash节点/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-12-14 10:54:31
+# 机场梯子 - 12月21日21.1M/S|免费Clash节点/Shadowrocket节点/V2ray节点/SSR节点/Singbox节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-12-21 12:13:46
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://jichangtizi.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://jichangtizi.github.io/uploads/2026/12/0-20261214.yaml
-- https://jichangtizi.github.io/uploads/2026/12/1-20261214.yaml
-- https://jichangtizi.github.io/uploads/2026/12/2-20261214.yaml
-- https://jichangtizi.github.io/uploads/2026/12/3-20261214.yaml
-- https://jichangtizi.github.io/uploads/2026/12/4-20261214.yaml
+- https://jichangtizi.github.io/uploads/2026/12/0-20261221.yaml
+- https://jichangtizi.github.io/uploads/2026/12/1-20261221.yaml
+- https://jichangtizi.github.io/uploads/2026/12/2-20261221.yaml
+- https://jichangtizi.github.io/uploads/2026/12/3-20261221.yaml
+- https://jichangtizi.github.io/uploads/2026/12/4-20261221.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://jichangtizi.github.io/uploads/2026/12/0-20261214.txt
-- https://jichangtizi.github.io/uploads/2026/12/1-20261214.txt
-- https://jichangtizi.github.io/uploads/2026/12/2-20261214.txt
-- https://jichangtizi.github.io/uploads/2026/12/3-20261214.txt
-- https://jichangtizi.github.io/uploads/2026/12/4-20261214.txt
+- https://jichangtizi.github.io/uploads/2026/12/0-20261221.txt
+- https://jichangtizi.github.io/uploads/2026/12/1-20261221.txt
+- https://jichangtizi.github.io/uploads/2026/12/2-20261221.txt
+- https://jichangtizi.github.io/uploads/2026/12/3-20261221.txt
+- https://jichangtizi.github.io/uploads/2026/12/4-20261221.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://jichangtizi.github.io/uploads/2026/12/20261214.json
+- https://jichangtizi.github.io/uploads/2026/12/20261221.json
 
 ## 更多Clash节点订阅 ：
 
